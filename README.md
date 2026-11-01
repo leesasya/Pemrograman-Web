@@ -25,6 +25,7 @@ NRP. 5025251045</p>
 | 05 | **Tugas 5: Javascript Exercise** | [View Directory](https://github.com/leesasya/Pemrograman-Web/tree/main/Tugas-5) |
 | 06 | **Tugas 6: Bootstrap Exercise** | [View Directory](https://github.com/leesasya/Pemrograman-Web/tree/main/Tugas-6) |
 | 07 | **ETS: Website LibraryReg** | [View Directory](https://github.com/leesasya/Pemrograman-Web/tree/main/ETS) |
+| 08 | **Tugas 7: Backend Exercise** | [View Directory](https://github.com/leesasya/Pemrograman-Web/tree/main/Tugas-7) |
 
 <br>
 
