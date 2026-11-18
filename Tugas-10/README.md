@@ -21,7 +21,7 @@ Tugas-10/
 ├── screenshots/               Dokumentasi tampilan
 ├── config.php                 Konfigurasi MySQL
 ├── database.sql               Skema database baru
-├── migration.sql              Penambahan kolom foto pada tabel Tugas Week 11
+├── migration.sql              Penambahan kolom foto pada tabel Tugas 9
 ├── functions.php              Koneksi, validasi, form, dan penyimpanan
 ├── index.php                  Beranda PPDB
 ├── form-daftar.php            Form pendaftaran
@@ -57,8 +57,6 @@ Form di [functions.php](functions.php) menggunakan `multipart/form-data` agar fi
 </form>
 ```
 
-Cuplikan ini menampilkan bagian penting; `action`, token CSRF, dan field biodata lengkap ada pada kode form.
-
 ### 2. Memvalidasi dan menyimpan foto
 
 `validate_foto()` di [functions.php](functions.php) memeriksa status upload, ukuran maksimal 2 MB, MIME, dan isi gambar. Setelah valid, `save_siswa()` menyimpan byte foto sebagai BLOB melalui PDO:
@@ -88,13 +86,7 @@ header('Content-Type: ' . $row['foto_mime']);
 echo $row['foto'];
 ```
 
-Potongan ini hanya menunjukkan alurnya; file aslinya juga menangani foto yang tidak ditemukan dan mengatur header respons lainnya. Gambar berada langsung di MySQL, sehingga proyek ini tidak memakai folder `uploads/`.
-
-Halaman database siswa belum memiliki login admin; biodata dan foto masih bisa diakses melalui URL halaman. Data siswa sungguhan memerlukan pembatasan akses sebelum aplikasi dipublikasikan.
-
 ## Dokumentasi screenshot
-
-Seluruh gambar dokumentasi menggunakan **biodata contoh** dan ilustrasi pas foto, bukan data siswa asli.
 
 | Kondisi | Screenshot |
 |---|---|
