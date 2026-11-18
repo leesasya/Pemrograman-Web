@@ -28,6 +28,7 @@ NRP. 5025251045</p>
 | 08 | **Tugas 7: Backend Exercise** | [View Directory](https://github.com/leesasya/Pemrograman-Web/tree/main/Tugas-7) |
 | 09 | **Tugas 8: Backend & Spesifikasi PPDB Online SMK Nusantara** | [View Directory](https://github.com/leesasya/Pemrograman-Web/tree/main/Tugas-8) |
 | 10 | **Tugas 9: CRUD Registrasi PPDB SMK Nusantara** | [View Directory](https://github.com/leesasya/Pemrograman-Web/tree/main/Tugas-9) |
+| 11 | **Tugas 10: Form Upload Pas Foto PPDB SMK Nusantara** | [View Directory](https://github.com/leesasya/Pemrograman-Web/tree/main/Tugas-10) |
 
 <br>
 
