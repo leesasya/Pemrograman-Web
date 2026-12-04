@@ -6,12 +6,6 @@
 
 **Kelas:** Pemrograman Web B
 
-## Deskripsi
-
-**Nusa** adalah portal sekolah dengan login untuk **admin, guru, siswa, dan wali murid**. Backend menggunakan PHP dan SQLite. Setiap akun mendapat dashboard sesuai perannya, sedangkan login gagal menampilkan pesan validasi.
-
-Admin dapat melihat daftar seluruh akun. Guru, siswa, dan wali murid hanya dapat membuka dashboard serta profil masing-masing.
-
 ## Struktur kode
 
 | File | Fungsi |
