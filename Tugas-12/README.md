@@ -91,6 +91,10 @@ $query->execute([$student['id']]);
 | --- | --- |
 | ![Form mahasiswa](screenshots/02-form-mahasiswa.png) | ![Validasi foto](screenshots/03-validasi-foto.png) |
 
+### Konfirmasi Hapus File
+
+![Konfirmasi hapus](screenshots/06-konfirmasi-hapus.png)
+
 ### Bukti pendaftaran per mahasiswa
 
 ![Bukti pendaftaran PDF](screenshots/04-bukti-pendaftaran-pdf.png)
@@ -98,7 +102,3 @@ $query->execute([$student['id']]);
 ### Laporan seluruh data mahasiswa
 
 ![Laporan PDF](screenshots/05-data-mahasiswa-pdf.png)
-
-### Konfirmasi Hapus File
-
-![Konfirmasi hapus](screenshots/06-konfirmasi-hapus.png)
