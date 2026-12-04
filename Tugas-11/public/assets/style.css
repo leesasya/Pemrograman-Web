@@ -1,0 +1,357 @@
+:root {
+    --blue: #225c8a;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 20px;
+    background: #f5f5f5;
+    color: #222;
+    font:
+        14px Arial,
+        sans-serif;
+    line-height: 1.5;
+}
+a {
+    color: #175783;
+}
+a:hover {
+    text-decoration: none;
+}
+button {
+    padding: 7px 12px;
+    border: 1px solid #aaa;
+    background: #eee;
+    color: #222;
+    cursor: pointer;
+    font: inherit;
+}
+button:hover {
+    background: #ddd;
+}
+:focus-visible {
+    outline: 2px solid #225c8a;
+    outline-offset: 3px;
+}
+.container {
+    max-width: 950px;
+    margin: 0 auto;
+    background: white;
+    border: 1px solid #bbb;
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px;
+}
+.header p {
+    margin: 0;
+}
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 18px;
+    padding: 10px 20px;
+    background: #e9eff3;
+    border-top: 1px solid #bbb;
+    border-bottom: 1px solid #bbb;
+}
+.menu a[aria-current='page'] {
+    font-weight: bold;
+}
+.menu form {
+    margin: 0 0 0 auto;
+}
+main {
+    padding: 20px;
+}
+h1 {
+    font-size: 24px;
+    margin: 0 0 18px;
+}
+h2 {
+    font-size: 18px;
+    margin: 0 0 12px;
+}
+h3 {
+    font-size: 16px;
+    margin: 0 0 12px;
+}
+p {
+    margin: 0 0 12px;
+}
+.welcome-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background: #e4edf2;
+    border: 1px solid #a9bdca;
+}
+.welcome-panel > div:first-child {
+    max-width: 530px;
+}
+.welcome-panel p {
+    margin-bottom: 15px;
+}
+.welcome-panel h2 {
+    font-size: 20px;
+}
+.panel {
+    margin: 0 0 20px;
+    padding: 18px;
+    border: 1px solid #bbb;
+    background: white;
+}
+.profile-details {
+    margin: 0;
+}
+.profile-details > div {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+.profile-details > div:last-child {
+    margin-bottom: 0;
+}
+.profile-details dt {
+    width: 110px;
+    flex-shrink: 0;
+}
+.profile-details dd {
+    margin: 0;
+}
+.access-list {
+    padding-left: 22px;
+    margin: 12px 0 0;
+}
+.access-list li {
+    margin-bottom: 5px;
+}
+.table-scroll {
+    overflow-x: auto;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th,
+td {
+    border: 1px solid #aaa;
+    padding: 10px;
+    text-align: left;
+}
+th {
+    background: #e9eff3;
+}
+.table-note {
+    margin-top: 12px;
+    font-size: 13px;
+}
+footer {
+    padding: 12px 20px;
+    border-top: 1px solid #bbb;
+    font-size: 12px;
+    color: #555;
+}
+.brand {
+    text-decoration: none;
+    color: #192c39;
+}
+/* Logo Nusa yang dipertahankan. */
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+}
+.brand > span:last-child {
+    font-size: 34px;
+    line-height: 1;
+    font-weight: 750;
+    letter-spacing: -1.8px;
+}
+.brand small {
+    display: block;
+    font-size: 8px;
+    letter-spacing: 2px;
+    margin-top: 8px;
+    font-weight: 650;
+}
+.brand-dot {
+    color: var(--blue);
+}
+.brand-mark {
+    width: 37px;
+    height: 37px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    transform: rotate(-5deg);
+}
+.brand-mark i {
+    background: var(--blue);
+    border-radius: 2px;
+}
+.brand-mark i:nth-child(2) {
+    border-radius: 2px 11px 2px 2px;
+    background: #7cabc6;
+}
+.brand-mark i:nth-child(3) {
+    background: #7cabc6;
+}
+/* Ilustrasi kartu akun yang dipertahankan. */
+.welcome-art {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-width: 180px;
+}
+.art-grid {
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    background-image:
+        linear-gradient(#ffffff0b 1px, transparent 1px),
+        linear-gradient(90deg, #ffffff0b 1px, transparent 1px);
+    background-size: 32px 32px;
+    transform: rotate(-10deg);
+    border-radius: 50%;
+}
+.id-card {
+    position: relative;
+    transform: rotate(9deg);
+    width: 140px;
+    height: 185px;
+    background: #f0f4f6;
+    border: 5px solid #fff;
+    border-radius: 11px;
+    color: #31586e;
+    padding: 12px 11px;
+    box-shadow: 10px 13px 0 #133f5a55;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.id-card-icon {
+    position: absolute;
+    left: 10px;
+    top: 9px;
+}
+.id-card-icon svg {
+    width: 14px;
+    height: 14px;
+}
+.id-card-name {
+    font-size: 11px;
+    font-weight: 750;
+    align-self: flex-end;
+    letter-spacing: -0.5px;
+}
+.id-avatar {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: #d5e3eb;
+    display: grid;
+    place-items: center;
+    font-size: 28px;
+    font-family: var(--serif);
+    margin: 14px 0 9px;
+}
+.id-card strong {
+    font-size: 11px;
+}
+.id-card-lines {
+    height: 4px;
+    width: 57px;
+    background: #d4dfe5;
+    border-radius: 5px;
+    margin-top: 12px;
+    box-shadow: 0 7px 0 #e2e8ec;
+}
+.id-check {
+    position: absolute;
+    right: -18px;
+    bottom: 24px;
+    background: #dbebe1;
+    color: #467359;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    border: 4px solid #245876;
+}
+.id-check svg {
+    width: 17px;
+}
+.welcome-art {
+    width: 180px;
+    min-width: 180px;
+    height: 210px;
+}
+.art-grid {
+    display: none;
+}
+.id-check {
+    border-color: #e4edf2;
+}
+.sr-only,
+.skip-link:not(:focus) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+.skip-link:focus {
+    display: block;
+    padding: 10px;
+    background: white;
+}
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    .header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 15px;
+        gap: 15px;
+    }
+    .menu {
+        padding: 10px 15px;
+        gap: 12px;
+    }
+    .menu form {
+        margin-left: 0;
+    }
+    main {
+        padding: 15px;
+    }
+    .welcome-panel {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+        gap: 10px;
+    }
+    .welcome-art {
+        align-self: center;
+    }
+    .panel {
+        padding: 12px;
+    }
+    th,
+    td {
+        padding: 7px;
+    }
+}

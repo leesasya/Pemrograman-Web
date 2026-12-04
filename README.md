@@ -6,10 +6,10 @@
 NRP. 5025251045</p>
 
 <a href="mailto:5025251045@student.its.ac.id">
-  <img src="https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white" alt="Gmail">
+  <img src="assets/badges/email.svg" alt="Email">
 </a>
 <a href="https://wa.me/6281285117780">
-  <img src="https://img.shields.io/badge/WhatsApp-000000?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp">
+  <img src="assets/badges/whatsapp.svg" alt="WhatsApp">
 </a>
 
 </div>
@@ -29,6 +29,8 @@ NRP. 5025251045</p>
 | 09 | **Tugas 8: Backend & Spesifikasi PPDB Online SMK Nusantara** | [View Directory](https://github.com/leesasya/Pemrograman-Web/tree/main/Tugas-8) |
 | 10 | **Tugas 9: CRUD Registrasi PPDB SMK Nusantara** | [View Directory](https://github.com/leesasya/Pemrograman-Web/tree/main/Tugas-9) |
 | 11 | **Tugas 10: Form Upload Pas Foto PPDB SMK Nusantara** | [View Directory](https://github.com/leesasya/Pemrograman-Web/tree/main/Tugas-10) |
+| 12 | **Tugas 11: Multiuser Login** | [View Directory](https://github.com/leesasya/Pemrograman-Web/tree/main/Tugas-11) |
+| 13 | **Tugas 12: PDF Reporting** | [View Directory](https://github.com/leesasya/Pemrograman-Web/tree/main/Tugas-12) |
 
 <br>
 
